@@ -1,2 +1,9 @@
 <Solution>
+  <Folder Name="/example/">
+    <Project Path="example/SimpleBrowser/SimpleBrowser.csproj" />
+  </Folder>
+  <Project Path="src/Shimakaze.WebView.Common/Shimakaze.WebView.Common.csproj" />
+  <Project Path="src/Shimakaze.WebView.Linux/Shimakaze.WebView.Linux.csproj" />
+  <Project Path="src/Shimakaze.WebView.MacOS/Shimakaze.WebView.MacOS.csproj" />
+  <Project Path="src/Shimakaze.WebView.Windows/Shimakaze.WebView.Windows.csproj" />
 </Solution>
